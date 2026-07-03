@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>São Jorge Gás</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <h2>🔥 São Jorge Gás </h2>
+
+    <!-- 🔥 CALCULADORA DE GÁS -->
+    <div class="card">
+        <h3>🧮 Calculadora de Gás</h3>
+
+        <div class="row">
+            <select id="tabela">
+                <option value="76">Tabela 76</option>
+                <option value="78">Tabela 78</option>
+                <option value="80">Tabela 80</option>
+            </select>
+
+            <input type="number" id="valorTotal" placeholder="Valor recebido">
+            <button onclick="calcular()">Calcular</button>
+        </div>
+
+        <div id="resultado"></div>
+    </div>
+
+    <!-- 🔥 RAMPA -->
+    <div class="card">
+        <h3>📏 Calculadora de Rampa</h3>
+
+        <div class="row">
+            <select id="tipoBotijao">
+                <option value="P13">P13</option>
+                <option value="P20">P20</option>
+                <option value="P45">P45</option>
+            </select>
+
+            <input type="number" id="altura" placeholder="Altura">
+            <input type="number" id="comprimento" placeholder="Comprimento">
+
+            <button onclick="calcularRampa()">Calcular</button>
+        </div>
+
+        <div id="resultadoRampa"></div>
+    </div>
+
+    <!-- 🔥 DASHBOARD -->
+    <div class="card">
+        <h3>➕ Novo Lançamento</h3>
+
+        <div class="row">
+            <select id="tipoLancamento">
+                <option value="P13">P13</option>
+                <option value="P20">P20</option>
+                <option value="P45">P45</option>
+            </select>
+
+            <select id="estado">
+                <option value="cheio">Cheio</option>
+                <option value="vazio">Vazio</option>
+            </select>
+
+            <input type="number" id="quantidade" placeholder="Quantidade">
+
+            <button onclick="adicionar()">Adicionar</button>
+        </div>
+    </div>
+
+    <div class="grid">
+
+        <div class="card table-card">
+            <h3>📋 Lançamentos</h3>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Tipo</th>
+                        <th>Estado</th>
+                        <th>Qtd</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+                <tbody id="tabelaLancamentos"></tbody>
+            </table>
+        </div>
+
+        <div class="card result-card">
+            <h3>📦 Fechamento Diário</h3>
+
+            <div id="resultadoFechamento"></div>
+
+            <button class="btn-fechar" onclick="fechar()">Fechar Dia</button>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
